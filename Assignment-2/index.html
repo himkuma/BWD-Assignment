@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Box Design</title>
+    <style>
+        body {
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 500px;
+            height: 250px;
+            border: 2px solid black;
+            position: relative;
+        }
+
+        .line1 {
+            position: absolute;
+            left: 21.5%;
+            top: 0;
+            height: 47%;
+            border-left: 2px solid black;
+        }
+
+        .line2 {
+            position: absolute;
+            left: 48.5%;
+            top: 47%;
+            height: 53%;
+            border-left: 2px solid black;
+        }
+
+        .line3 {
+            position: absolute;
+            top: 47%;
+            width: 100%;
+            border-top: 2px solid black;
+        }
+
+        .line4 {
+            position: absolute;
+            left: 48.5%;
+            top: 74%;
+            width: 51.5%;
+            border-top: 2px solid black;
+        }
+
+        .line5 {
+            position: absolute;
+            left: 48.5%;
+            top: 74%;
+            width: 51.5%;
+            border-bottom: 2px solid black;
+            height: 26%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+        <div class="line4"></div>
+        <div class="line5"></div>
+    </div>
+
+</body>
+</html>
