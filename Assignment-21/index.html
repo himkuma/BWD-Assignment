@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Work - 21</title>
+    <!-- CSS file ko link kiya hai -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Lab Work - 21 Solutions</h2>
+
+    <!-- Task 1: Change paragraph text -->
+    <div class="task">
+        <h3>1. Change Text</h3>
+        <p id="message">Original text before clicking the button.</p>
+        <button onclick="changeText()">Change Text</button>
+    </div>
+
+    <!-- Task 2: Change paragraph color -->
+    <div class="task">
+        <h3>2. Change Color</h3>
+        <p id="title">This paragraph color will change.</p>
+        <button onclick="changeColor('red')">Red</button>
+        <button onclick="changeColor('blue')">Blue</button>
+    </div>
+
+    <!-- Task 3: Display current date and time -->
+    <div class="task">
+        <h3>3. Show Current Date & Time</h3>
+        <p id="date">Click the button to see the current date and time.</p>
+        <button onclick="showDateTime()">Show Date & Time</button>
+    </div>
+
+    <!-- Task 4: Sum of two numbers -->
+    <div class="task">
+        <h3>4. Sum of Two Numbers</h3>
+        <input type="number" id="num1" placeholder="Enter first number">
+        <input type="number" id="num2" placeholder="Enter second number">
+        <button onclick="calculateSum()">Add Numbers</button>
+        <p id="result">Sum: </p>
+    </div>
+
+    <!-- Task 5: Change box background color -->
+    <div class="task">
+        <h3>5. Change Box Background Color</h3>
+        <div id="box">Box</div>
+        <button onclick="changeBoxColor()">Change Box Color</button>
+    </div>
+
+    <!-- JavaScript file ko link kiya hai -->
+    <script src="script.js"></script>
+</body>
+</html>
